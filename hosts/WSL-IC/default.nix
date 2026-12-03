@@ -18,11 +18,9 @@ in
       nixos.user
       nixos.theme
       nixos.shell
-      nixos.git
       nixos.llm
       nixos.devops
       nixos.ssh
-      nixos.nixmate
     ];
     nixpkgs.hostPlatform = "x86_64-linux";
     networking.hostName = hostname;
